@@ -4,8 +4,9 @@ const colors = require('colors');
 
 const DEFAULT_QUNIT_TIMEOUT = 30000;
 const DEFAULT_PUPPETEER_TIMEOUT = 30000;
-const CHROME_HEADLESS_OLD = 'old';
-const CHROME_HEADLESS_NEW = 'new';
+// Puppeteer 22+ dropped 'old'/'new': 'shell' runs chrome-headless-shell (old headless), true runs new headless
+const CHROME_HEADLESS_OLD = 'shell';
+const CHROME_HEADLESS_NEW = true;
 const CALLBACKS_PREFIX = 'qunit_puppeteer_runner';
 const MODULE_START_CB = `${CALLBACKS_PREFIX}_moduleStart`;
 const MODULE_DONE_CB = `${CALLBACKS_PREFIX}_moduleDone`;

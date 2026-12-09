@@ -21,9 +21,9 @@ node-qunit-puppeteer <URL> [<timeout>] [<puppeteerArgs>]
 
 #### Chrome headless
 
-Defaults to 'old', as that was the previous behaviour in chrome.
+Defaults to the old headless mode (puppeteer's `headless: 'shell'`, which runs `chrome-headless-shell`), as that was the previous behaviour in chrome.
 
-To toggle use `--headless=new` flag, add `--chrome-headless-new` to cli arguments.
+To use the new headless mode (puppeteer's `headless: true`), add `--chrome-headless-new` to cli arguments.
 or `chromeHeadlessNew: true` to qunitArgs.
 
 #### Examples
@@ -35,6 +35,9 @@ or `chromeHeadlessNew: true` to qunitArgs.
 `node-qunit-puppeteer ./test/test-runner.html 10000 "--chrome-headless-new"`
 
 ### Node module
+
+Requires Node.js 22.12 or later (puppeteer 25).
+
 
 - npm: `npm install node-qunit-puppeteer --save-dev`
 - yarn: `yarn add node-qunit-puppeteer --dev`
