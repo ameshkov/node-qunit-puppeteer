@@ -1,6 +1,6 @@
 {
     "name": "node-qunit-puppeteer",
-    "version": "2.2.1",
+    "version": "3.0.0",
     "description": "A simple node module for running qunit tests with headless Chromium",
     "repository": {
         "type": "git",
@@ -10,6 +10,9 @@
         "node-qunit-puppeteer": "cli.js"
     },
     "main": "index.js",
+    "engines": {
+        "node": ">=22.12.0"
+    },
     "scripts": {
         "test": "node test/test-runner.js",
         "lint": "eslint index.js cli.js test/**/*.js",
@@ -17,7 +20,7 @@
     },
     "dependencies": {
         "colors": "^1.4.0",
-        "puppeteer": "^24.5.0"
+        "puppeteer": "^25.0.0"
     },
     "keywords": [
         "qunit",
